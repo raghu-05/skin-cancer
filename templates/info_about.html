@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}DermDetect AI - About{% endblock %}
+{% block head_css %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/info.css') }}">
+{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="about-card">
+        <h2>About This Project</h2>
+        <p>This website is a demonstration of a deep learning model for skin lesion classification. It was created to show how AI can be applied to medical imaging.</p>
+        
+        <h3>The Model</h3>
+        <p>The classification model is a <strong>EfficientNetB2</strong> convolutional neural network (CNN), fine-tuned on the <strong>HAM10000 ("Human Against Machine") dataset</strong>. To handle the significant class imbalance in the dataset, a <strong>Focal Loss</strong> function was used during training.</p>
+        
+        <h3>The Stack</h3>
+        <ul>
+            <li><strong>Backend:</strong> Flask (Python)</li>
+            <li><strong>Deep Learning:</strong> TensorFlow & Keras</li>
+            <li><strong>Frontend:</strong> HTML, CSS, JavaScript</li>
+        </ul>
+
+        <h3>⚠️ Disclaimer</h3>
+        <p>This tool is <strong>not a substitute for professional medical advice</strong>, diagnosis, or treatment. Never disregard professional medical advice or delay in seeking it because of something you have read on this website.</p>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}DermDetect AI - Home{% endblock %}
+{% block head_css %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/home.css') }}">
+{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <div class="hero-content">
+        <h1>Welcome to DermDetect AI</h1>
+        <p>AI-powered skin lesion classification using deep learning. <br>Upload an image and get an analysis in seconds.</p>
+        <a href="{{ url_for('predictor') }}" class="cta-button">Get Started</a>
+    </div>
+</section>
+
+<section class="features container">
+    <h2>How It Works</h2>
+    <div class="features-grid">
+        <div class="feature-card">
+            <h3>1. Upload Image</h3>
+            <p>Select a clear, well-lit image of a skin lesion from your device.</p>
+        </div>
+        <div class="feature-card">
+            <h3>2. AI Analysis</h3>
+            <p>Our EfficientNetB2 model analyzes the image against 7 different lesion types.</p>
+        </div>
+        <div class="feature-card">
+            <h3>3. View Results</h3>
+            <p>Receive a prediction and confidence score. Remember: always consult a dermatologist.</p>
+        </div>
+    </div>
+</section>
+{% endblock %}

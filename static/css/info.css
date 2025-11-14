@@ -1,0 +1,49 @@
+.container h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-top: 20px;
+}
+.container > p {
+    text-align: center;
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.lesion-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.lesion-card, .about-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: var(--card-shadow);
+    border: 1px solid var(--border-color);
+}
+
+.lesion-card h3 {
+    font-size: 1.4rem;
+    color: var(--primary-dark);
+}
+
+.about-card {
+    max-width: 900px;
+    margin: 20px auto;
+}
+.about-card h3 {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    margin-top: 20px;
+}
+.about-card ul {
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+.about-card .disclaimer p {
+    color: #721c24;
+}

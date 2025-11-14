@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}DermDetect AI - Lesion Types{% endblock %}
+{% block head_css %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/info.css') }}">
+{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h2>About the Lesion Types</h2>
+    <p>The model is trained to identify 7 different types of skin lesions based on the HAM10000 dataset.</p>
+    
+    <div class="lesion-grid">
+        {% for key, info in lesions.items() %}
+        <div class="lesion-card">
+            <h3>{{ info.full_name }} ({{ key }})</h3>
+            <p>{{ info.description }}</p>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}
